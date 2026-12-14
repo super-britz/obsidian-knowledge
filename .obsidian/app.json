@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "raw/assets",
+  "attachmentFolderPath": "assets",
   "alwaysUpdateLinks": true,
   "newFileLocation": "current",
   "showUnsupportedFiles": true

@@ -14,11 +14,12 @@
 
 | 位置 | 用途 |
 | --- | --- |
-| [wiki/00-索引.md](wiki/00-索引.md) | 问题入口、专题路线和通用方法 |
-| `wiki/` | 按主题整理的长期知识页 |
-| `raw/` | 原始文章、课程文字稿、链接说明与附件 |
+| [wiki/00-索引.md](wiki/00-索引.md) | 按问题查找笔记，按主题或课程系统学习 |
+| `wiki/` | [软件开发](wiki/软件开发/00-索引.md)、[人工智能](wiki/人工智能/00-索引.md)、[英语学习](wiki/英语学习/00-索引.md)、[个人成长](wiki/个人成长/00-索引.md)、[课程学习](wiki/课程学习/00-索引.md) |
+| `raw/` | 原始文章、课程文字稿与来源卡 |
+| `assets/` | 笔记配图与 Obsidian 附件 |
 | [AGENTS.md](AGENTS.md) | 知识库维护规则 |
 
 添加资料时，先放入 `raw/`，再整合进相关 wiki 页面。原始资料保留，整理历史由 Git 记录。
 
-本库的初始组织方式来自 [Karpathy 的 LLM Wiki 构想](raw/links/2026-06-04-Karpathy%20LLM%20Wiki.md)；具体说明见 [LLM Wiki 模式](wiki/LLM%20Wiki%20模式.md)。
+本库的初始组织方式来自 [Karpathy 的 LLM Wiki 构想](raw/links/2026-06-04-Karpathy%20LLM%20Wiki.md)，具体说明见 [LLM Wiki 模式](wiki/个人成长/LLM%20Wiki.md)。
