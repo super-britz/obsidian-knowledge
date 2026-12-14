@@ -2,13 +2,13 @@
 type: 方法论
 status: 已整理
 created: 2026-09-11
-updated: 2026-12-11
+updated: 2026-12-14
 basis: Claude Academy 课程整理与机制推导
 sources:
   - "raw/links/2026-09-11-Claude Academy AI-Native SDLC Playbook.md"
 related:
   - "wiki/软件开发/AI辅助研发/上下文工程与知识复利.md"
-  - "wiki/个人成长/思考与行动/认知工作流.md"
+  - "wiki/个人成长/认知工作流.md"
   - "wiki/人工智能/Agent架构/00-索引.md"
 aliases:
   - "AI-Native SDLC-从代码生成到可验证交付闭环"
