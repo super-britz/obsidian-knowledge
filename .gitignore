@@ -9,3 +9,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# 书的原文（全书稿、逐章记录）只留在本地，不提交
+raw/books/
