@@ -4,6 +4,7 @@ Thumbs.db
 # Obsidian local workspace state
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/appearance.json
 .obsidian/cache/
 
 # Temporary files
